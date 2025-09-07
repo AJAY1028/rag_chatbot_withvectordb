@@ -1,0 +1,56 @@
+# Core FastAPI and Web Framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# CORS and HTTP
+aiohttp
+aiofiles
+
+# Environment and Configuration
+python-dotenv
+
+# Data Models and Validation
+pydantic
+
+# LangGraph and LangChain (Latest)
+langgraph
+langchain
+langchain-core
+langchain-google-genai
+
+# Document Processing
+PyPDF2
+python-docx
+pandas
+openpyxl
+
+# Image Processing and OCR
+Pillow
+pytesseract
+
+# Text Processing
+beautifulsoup4
+lxml
+
+# Async HTTP Client
+httpx
+
+# Utilities
+typing-extensions
+pathlib2
+
+# Optional: Enhanced logging and monitoring
+structlog
+
+# Optional: For advanced text splitting
+tiktoken
+
+# Development and Testing (Optional)
+pytest
+pytest-asyncio
+black
+flake8
+
+# Production WSGI Server (Optional)
+gunicorn
